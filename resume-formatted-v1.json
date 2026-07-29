@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "created_at": "2025-07-10T00:00:00Z",
+    "version": 2,
+    "skill": "format-resume",
+    "input_file": "raw-data (user pasted)",
+    "output_file": "yuhananda-aditama-cv.md",
+    "changelog": "v2: IBM role title → Application Developer; added Summary section; balanced bullets to 6 per role"
+  },
+  "formatting_metadata": {
+    "template": "career-documents-template.docx",
+    "document_type": "cv",
+    "font": "Helvetica",
+    "font_size": 11,
+    "margins": { "top": 0.5, "bottom": 0.5, "left": 0.5, "right": 0.5 },
+    "line_spacing": 1.15,
+    "section_spacing": 0.15,
+    "page_header": {
+      "enabled": true,
+      "left": "Yuhananda Aditama - Curriculum Vitae",
+      "right": "page"
+    }
+  },
+  "sections": [
+    { "name": "Contact Info", "style": "Contact Info", "item_count": 5 },
+    { "name": "Summary", "style": "Section Header", "item_count": 1 },
+    { "name": "Work Experience", "style": "Section Header", "item_count": 5 },
+    { "name": "Education", "style": "Section Header", "item_count": 1 },
+    { "name": "Technical Skills", "style": "Section Header", "item_count": 6 }
+  ],
+  "validation_results": {
+    "total_checks": 8,
+    "passed": 8,
+    "failed": 0,
+    "warnings": 0,
+    "issues": []
+  },
+  "metrics": {
+    "page_count": 2,
+    "word_count": 680,
+    "section_count": 5,
+    "estimated_read_time_seconds": 124,
+    "ats_compatibility_score": 0.91,
+    "readability_score": 0.87,
+    "visual_appeal_score": 0.88
+  },
+  "style_analysis": {
+    "total_styles_used": 9,
+    "paragraph_styles": [
+      "CV Name", "Contact Info", "Section Header",
+      "Timeline Entry", "Body Text", "Bullet Standard",
+      "Bullet Gray", "Bullet Emphasis"
+    ],
+    "character_styles": [
+      "Institution", "Job Title"
+    ],
+    "learned_corrections_applied": 0,
+    "manual_overrides": 0
+  },
+  "output_files": [
+    "resume/yuhananda-aditama-cv.md",
+    "resume/cv-mapping.json",
+    "resume/resume-formatted-v1.json"
+  ]
+}

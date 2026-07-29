@@ -1,0 +1,113 @@
+Yuhananda Aditama
+Email: yuhananda.aditama.tech@gmail.com
+Phone: +62 857 9926 1521
+Location: Yogyakarta, Indonesia
+LinkedIn: linkedin.com/in/yuhanadit
+
+
+SUMMARY
+
+Results-driven Application Developer and Technical Consultant with 7 years of experience in Android mobile development, backend engineering, enterprise systems, and AI tooling. Proficient in Kotlin, Java, Spring Boot, and cloud-native technologies. Track record of delivering production-grade mobile applications, designing clean and maintainable codebases, and coaching engineering teams through hands-on bootcamp instruction. Currently at IBM Delivery Indonesia, applying AI Engineering practices and implementing enterprise-scale quality assurance platforms.
+
+
+WORK EXPERIENCE
+
+Job Title: Bootcamp Participant, Technical Consultant Track, Java Android Developer
+Company: XSIS Mitra Utama
+Location: Indonesia
+Start Date: September 2018
+End Date: November 2018
+
+- Completed an intensive Android development bootcamp covering the full mobile engineering stack
+- Mastered core languages Kotlin and Java, architecture patterns MVVM, MVI, MVP, and MVC, and reactive programming using Coroutines, RxJava, and Flow
+- Built foundational skills in UI development with Jetpack Compose, RecyclerView, and Navigation Components, and dependency injection using Dagger, Hilt, and Koin
+- Worked with Firebase suite including Firestore, Auth, Crashlytics, and FCM, and Retrofit and OkHttp networking with Room and DataStore persistence
+- Applied testing and quality tools including Espresso, JUnit, Ktlint, and LeakCanary
+- Distributed applications via Firebase Distribution and Google Play Store using signed APK
+
+
+Job Title: Technical Consultant, Java Android Developer
+Company: XSIS Mitra Utama, Client PT Sandika Cahaya Mandiri (liteBIG)
+Location: Indonesia
+Start Date: November 2018
+End Date: June 2020
+
+- Maintained and evolved liteBIG SuperApps, a multi-feature platform combining chat, social media timeline, marketplace, donation, and PPOB features
+- Designed and built the social media and marketplace modules from scratch as new product verticals
+- Led the architectural migration from liteBIG Messenger to the full liteBIG SuperApps platform
+- Developed multiple white-label applications derived from the SuperApps base for external clients with custom requirements
+- Implemented XMPP-based secure messaging with end-to-end encryption using OMEMO, OTR, and OpenPGP, including file sharing and read receipts
+- Applied XMPP protocol extensions to optimise message sync, file transfer, and battery performance on mobile devices
+
+
+Job Title: Technical Consultant, Kotlin Android Developer
+Company: XSIS Mitra Utama, Client PT Tri Adi Bersama (AnterAJA)
+Location: Indonesia
+Start Date: November 2018
+End Date: June 2020
+
+- Maintained AnterAJA B2B internal logistics application and AnterAJA B2C consumer application on Google Play Store
+- Architected and built a cargo monitoring application and a separate COD Cash on Delivery application from the ground up
+- Integrated MoEngage analytics and Firebase Analytics for user behaviour tracking and campaign measurement
+- Created reusable Android artifact libraries shared across multiple AnterAJA internal applications
+- Implemented package label printing for logistics operations and integrated Google Maps API for real-time shipment tracking
+- Enforced Clean Code principles and MVVM Model-View-ViewModel architecture across the entire codebase
+
+
+Job Title: Bootcamp Instructor and Curriculum Developer
+Company: XSIS Mitra Utama
+Location: Indonesia
+Start Date: June 2022
+End Date: May 2025
+
+- Designed and delivered bootcamp curricula for Spring Boot backend development using Thymeleaf, PostgreSQL, message brokers, containers, and microservices
+- Taught Kotlin Android Development covering the full Android stack including architecture patterns, testing, and app distribution
+- Taught QA Automation covering manual testing, JMeter, Postman, Katalon Studio, SDLC, and STLC testing methodologies
+- Authored end-to-end syllabi and course materials for two new tracks: Next.js Fullstack with TypeScript and .NET Core Backend with Vue.js Frontend
+- Mentored cohorts of engineers from software fundamentals to production-ready mobile and backend development
+- Maintained and updated curriculum content to reflect current industry trends and tooling evolution
+
+
+Job Title: Application Developer
+Company: IBM Delivery Indonesia
+Location: Indonesia
+Start Date: May 2025
+End Date: Present
+
+- Delivered enterprise training on large-scale business systems including ERP Enterprise Resource Planning with Oracle and CRM Customer Relationship Management with Salesforce
+- Implemented IBM Ignite Quality Platform Plus IQP+, a full lifecycle testing platform supporting end-to-end quality assurance workflows
+- Applied AI Engineering and Vibe Coding practices using IBM Consulting Advantage and IBM Bob to accelerate software delivery
+- Collaborated with cross-functional teams to integrate quality platform tooling into client delivery pipelines
+- Contributed to AI-assisted development workflows leveraging large language models for code generation and review
+- Supported IBM consulting practice in enterprise digital transformation engagements
+
+
+EDUCATION
+
+Degree: Bachelor of Science in Mathematics Education
+Institution: Yogyakarta State University
+Graduation Year: 2018
+
+Relevant coursework: Calculus, Linear Algebra, Discrete Mathematics, Numerical Methods, Statistics, Abstract Algebra, Complex Variables, Differential Equations, Operations Research, Linear Programming, Computer Programming, Computer and Information Technology, Applied Computing, Entrepreneurship
+
+
+CERTIFICATIONS
+
+Certification: Oracle APEX Cloud Developer Professional
+Issuing Organization: Oracle
+Status: Active
+Description: Validates expertise in building secure, scalable, AI-powered low-code enterprise applications for cloud and on-premises deployment using Oracle APEX
+Credential URL: https://catalog-education.oracle.com/ords/certview/sharebadge?id=E7864A821E23BCEA13AFD2F2B29D56E71BB66ADCB8F6CFDA6262E4D623D96541
+
+
+SKILLS
+
+Programming Languages: Kotlin, Java, TypeScript, C#, SQL
+Mobile Development: Android SDK, Jetpack Compose, RecyclerView, Navigation Components, MVVM, MVI, MVP, MVC, Retrofit, OkHttp, Room Database, DataStore, SharedPreferences, Coroutines, RxJava, RxKotlin, Flow, LiveData, WorkManager, Dagger, Hilt, Koin, Kodein, Espresso, JUnit, Ktlint, Detekt, LeakCanary, Firebase Distribution, Google Play Store
+Backend Development: Spring Boot, Java, Microservices, RESTful APIs, PostgreSQL, Message Brokers, Thymeleaf, .NET Core
+Web Development: Next.js, TypeScript, Vue.js, HTML, CSS
+Cloud and DevOps: Firebase, Firestore, Firebase Authentication, Firebase Analytics, Firebase Crashlytics, Firebase Cloud Messaging, Google Maps API, Google Play Services, Docker, Containers
+Enterprise Systems: Oracle ERP, Salesforce CRM, Oracle APEX, IBM Ignite Quality Platform Plus IQP+, IBM Consulting Advantage, IBM Bob
+Testing and QA: JUnit, Espresso, JMeter, Postman, Katalon Studio, Manual Testing, SDLC, STLC, Software Testing Life Cycle, Ktlint, Detekt, LeakCanary
+Version Control: Git, GitHub, Bitbucket, GitLab
+Development Tools: Android Studio, IntelliJ IDEA

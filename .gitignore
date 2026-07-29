@@ -1,0 +1,6 @@
+# Python generator script
+generate_ats_docx.py
+
+# OS files
+.DS_Store
+Thumbs.db
