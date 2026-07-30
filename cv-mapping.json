@@ -15,6 +15,7 @@
     { "text": "+62 857 9926 1521", "style": "Contact Info" },
     { "text": "Yogyakarta, Indonesia", "style": "Contact Info" },
     { "text": "linkedin.com/in/yuhanadit", "style": "Contact Info" },
+    { "text": "github.com/yuhanadit-tech", "style": "Contact Info" },
 
     { "text": "SUMMARY", "style": "Section Header" },
     { "text": "Results-driven Application Developer and Technical Consultant with 7+ years of experience spanning Android mobile development, backend engineering, enterprise systems, and AI tooling. Proficient in Kotlin, Java, Spring Boot, and cloud-native technologies, with a track record of delivering production-grade mobile applications, architecting clean and maintainable codebases, and coaching engineering talent through hands-on bootcamp instruction. Currently at IBM, applying AI Engineering practices and implementing enterprise-scale quality platforms.", "style": "Body Text" },
@@ -35,7 +36,7 @@
     { "text": "Mastered core languages (Kotlin, Java), architecture patterns (MVVM, MVI, MVP, MVC), and reactive programming (Coroutines, RxJava, Flow)", "style": "Bullet Standard" },
     { "text": "Built foundational skills in UI development (Jetpack Compose, RecyclerView, Navigation Components) and dependency injection (Dagger, Hilt, Koin)", "style": "Bullet Standard" },
     { "text": "Worked with Firebase suite (Firestore, Auth, Crashlytics, FCM), Retrofit/OkHttp networking, and Room/DataStore persistence", "style": "Bullet Standard" },
-    { "text": "Applied testing and quality tools: Espresso, JUnit, Ktlint, Detekt, LeakCanary, Chucker", "style": "Bullet Standard" },
+    { "text": "Applied testing and quality tools: Espresso, JUnit, Ktlint, LeakCanary, SonarQube", "style": "Bullet Standard" },
     { "text": "Distributed apps via Firebase Distribution, Google Play Store (signed APK)", "style": "Bullet Standard" },
 
     {
@@ -59,11 +60,11 @@
     { "text": "Applied XMPP protocol extensions (XEP-0065, XEP-0198, XEP-0280, XEP-0313, XEP-0363) to optimise sync, file transfer, and battery performance", "style": "Bullet Gray" },
 
     {
-      "text": "November 2018 – June 2020   XSIS Mitra Utama → PT Tri Adi Bersama (AnterAJA)",
+      "text": "November 2018 – June 2020   XSIS Mitra Utama → PT Tri Adi Bersama (AnterAja)",
       "style": "Timeline Entry",
       "inline": [
         { "text": "XSIS Mitra Utama", "style": "Institution" },
-        { "text": "PT Tri Adi Bersama (AnterAJA)", "style": "Institution" }
+        { "text": "PT Tri Adi Bersama (AnterAja)", "style": "Institution" }
       ]
     },
     {
@@ -71,12 +72,12 @@
       "style": "Body Text",
       "inline": [{ "text": "Technical Consultant – Kotlin Android Developer", "style": "Job Title" }]
     },
-    { "text": "Maintained AnterAJA B2B internal logistics app and AnterAJA B2C consumer app on Google Play Store", "style": "Bullet Standard" },
+    { "text": "Maintained AnterAja B2B internal logistics app and AnterAja B2C consumer app on Google Play Store", "style": "Bullet Standard" },
     { "text": "Architected and built a cargo monitoring application and a separate COD (Cash on Delivery) application from the ground up", "style": "Bullet Standard" },
     { "text": "Integrated MoEngage analytics and Firebase Analytics for user behaviour tracking and campaign measurement", "style": "Bullet Standard" },
-    { "text": "Created reusable Android artifact libraries shared across multiple AnterAJA internal applications", "style": "Bullet Standard" },
+    { "text": "Created reusable Android artifact libraries shared across multiple AnterAja internal applications", "style": "Bullet Standard" },
     { "text": "Implemented package label printing for logistics and Google Maps API integration for real-time shipment tracking", "style": "Bullet Standard" },
-    { "text": "Enforced Clean Code principles and MVVM architecture across the entire codebase", "style": "Bullet Standard" },
+    { "text": "Enforced Clean Code principles and MVVM architecture across the entire codebase, and implemented Unit Tests, Incremental Tests, and SonarQube for code quality analysis", "style": "Bullet Standard" },
 
     {
       "text": "June 2022 – May 2025   XSIS Mitra Utama",
@@ -96,7 +97,7 @@
     { "text": "Maintained and updated curriculum content to reflect industry trends and tooling evolution", "style": "Bullet Standard" },
 
     {
-      "text": "May 2025 – Present   IBM",
+      "text": "May 2025 – Present   IBM Delivery Indonesia",
       "style": "Timeline Entry",
       "inline": [{ "text": "IBM", "style": "Institution" }]
     },
@@ -105,7 +106,7 @@
       "style": "Body Text",
       "inline": [{ "text": "Application Developer", "style": "Job Title" }]
     },
-    { "text": "Delivered enterprise training on large-scale business systems including ERP (Oracle) and CRM (Salesforce)", "style": "Bullet Standard" },
+    { "text": "Participated in enterprise training on large-scale business systems including ERP (Oracle) and CRM (Salesforce)", "style": "Bullet Standard" },
     { "text": "Implemented IBM Ignite Quality Platform Plus (IQP+) — a full lifecycle testing platform supporting end-to-end quality assurance workflows", "style": "Bullet Emphasis" },
     { "text": "Applied AI Engineering and Vibe Coding practices using IBM Consulting Advantage and IBM Bob to accelerate delivery", "style": "Bullet Standard" },
     { "text": "Collaborated with cross-functional teams to integrate quality platform tooling into client delivery pipelines", "style": "Bullet Standard" },
@@ -119,7 +120,7 @@
       "style": "Timeline Entry",
       "inline": [{ "text": "Bachelor's Degree in Mathematics Education", "style": "Institution" }]
     },
-    { "text": "Universitas PGRI Yogyakarta", "style": "Body Text" },
+    { "text": "Yogyakarta State University", "style": "Body Text" },
     { "text": "38 courses including: Calculus, Linear Algebra, Discrete Mathematics, Numerical Methods, Statistics, Abstract Algebra, Differential Equations, Operations Research, Computer Programming", "style": "Bullet Gray" },
 
     { "text": "CERTIFICATIONS", "style": "Section Header" },
@@ -138,7 +139,7 @@
     { "text": "Backend/Web: Spring Boot, Microservices, PostgreSQL, .NET Core, Next.js, TypeScript, Vue.js, Thymeleaf", "style": "Bullet Standard" },
     { "text": "Cloud/DevOps: Firebase (Firestore, Auth, Analytics, Crashlytics, FCM), Google Maps API, Docker", "style": "Bullet Standard" },
     { "text": "Enterprise/AI: Salesforce CRM, Oracle ERP, IBM IQP+, IBM Consulting Advantage, IBM Bob", "style": "Bullet Standard" },
-    { "text": "Testing/QA: JUnit, Espresso, JMeter, Postman, Katalon, Manual Testing, SDLC/STLC, Ktlint, Detekt", "style": "Bullet Standard" },
-    { "text": "Tools: Git, GitHub, Bitbucket, GitLab, Android Studio, IntelliJ IDEA", "style": "Bullet Standard" }
+    { "text": "Testing/QA: JUnit, Espresso, JMeter, Postman, Katalon, SonarQube, Manual Testing, SDLC/STLC, Ktlint, LeakCanary", "style": "Bullet Standard" },
+    { "text": "Tools: Git, GitHub, Bitbucket, GitLab, Android Studio, IntelliJ IDEA, Visual Studio Code", "style": "Bullet Standard" }
   ]
 }

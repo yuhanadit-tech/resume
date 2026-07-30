@@ -4,6 +4,7 @@
 **Phone:** +62 857 9926 1521  
 **Location:** Yogyakarta, Indonesia  
 **LinkedIn:** linkedin.com/in/yuhanadit
+**GitHub:** github.com/yuhanadit-tech
 
 ---
 
@@ -22,7 +23,7 @@ Results-driven Application Developer and Technical Consultant with 7+ years of e
 - Mastered core languages (Kotlin, Java), architecture patterns (MVVM, MVI, MVP, MVC), and reactive programming (Coroutines, RxJava, Flow)
 - Built foundational skills in UI development (Jetpack Compose, RecyclerView, Navigation Components) and dependency injection (Dagger, Hilt, Koin)
 - Worked with Firebase suite (Firestore, Auth, Crashlytics, FCM), Retrofit/OkHttp networking, and Room/DataStore persistence
-- Applied testing and quality tools: Espresso, JUnit, Ktlint, LeakCanary
+- Applied testing and quality tools: Espresso, JUnit, Ktlint, LeakCanary, SonarQube
 - Distributed apps via Firebase Distribution, Google Play Store (signed APK)
 
 ---
@@ -41,15 +42,15 @@ Results-driven Application Developer and Technical Consultant with 7+ years of e
 ---
 
 **November 2018 – June 2020**  
-**XSIS Mitra Utama → Client: PT Tri Adi Bersama (AnterAJA)**  
+**XSIS Mitra Utama → Client: PT Tri Adi Bersama (AnterAja)**
 *Technical Consultant – Kotlin Android Developer*
 
-- Maintained **AnterAJA B2B** internal logistics app and **AnterAJA B2C** consumer app on Google Play Store
+- Maintained **AnterAja B2B** internal logistics app and **AnterAja B2C** consumer app on Google Play Store
 - Architected and built a **cargo monitoring application** and a separate **COD (Cash on Delivery) application** from the ground up
 - Integrated **MoEngage analytics** and **Firebase Analytics** for user behaviour tracking and campaign measurement
-- Created reusable **Android artifact libraries** shared across multiple AnterAJA internal applications
+- Created reusable **Android artifact libraries** shared across multiple AnterAja internal applications
 - Implemented **package label printing** for logistics operations and **Google Maps API** integration for real-time shipment tracking
-- Enforced **Clean Code** principles and **MVVM architecture** across the entire codebase
+- Enforced **Clean Code** principles and **MVVM architecture** across the entire codebase, and implemented **Unit Tests**, **Incremental Tests**, and **SonarQube** for code quality analysis
 
 ---
 
@@ -70,7 +71,7 @@ Results-driven Application Developer and Technical Consultant with 7+ years of e
 **IBM Delivery Indonesia**  
 *Application Developer*
 
-- Delivered enterprise training on large-scale business systems including **ERP (Oracle)** and **CRM (Salesforce)**
+- Participated in enterprise training on large-scale business systems including **ERP (Oracle)** and **CRM (Salesforce)**
 - Implemented IBM's **Ignite Quality Platform Plus (IQP+)** — a full lifecycle testing platform supporting end-to-end quality assurance workflows
 - Applied **AI Engineering and Vibe Coding** practices using **IBM Consulting Advantage** and **IBM Bob** to accelerate delivery
 - Collaborated with cross-functional teams to integrate quality platform tooling into client delivery pipelines
@@ -118,9 +119,9 @@ Validates expertise in building secure, scalable, AI-powered low-code enterprise
 - IBM Consulting Advantage, IBM Bob (AI Engineering)
 
 **Testing & QA**
-- JUnit, Espresso, JMeter, Postman, Katalon
-- Manual Testing, SDLC/STLC, Ktlint, Detekt, LeakCanary
+- JUnit, Espresso, JMeter, Postman, Katalon, SonarQube
+- Manual Testing, SDLC/STLC, Ktlint, LeakCanary
 
 **Version Control & Tools**
 - Git, GitHub, Bitbucket, GitLab
-- Android Studio, IntelliJ IDEA
+- Android Studio, IntelliJ IDEA, Visual Studio Code
