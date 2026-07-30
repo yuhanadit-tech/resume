@@ -23,21 +23,58 @@
     { "text": "WORK EXPERIENCE", "style": "Section Header" },
 
     {
-      "text": "September 2018 – November 2018   XSIS Mitra Utama",
+      "text": "May 2025 – Present   IBM Delivery Indonesia",
+      "style": "Timeline Entry",
+      "inline": [{ "text": "IBM", "style": "Institution" }]
+    },
+    {
+      "text": "Application Developer",
+      "style": "Body Text",
+      "inline": [{ "text": "Application Developer", "style": "Job Title" }]
+    },
+    { "text": "Participated in enterprise training on large-scale business systems including ERP (Oracle) and CRM (Salesforce)", "style": "Bullet Standard" },
+    { "text": "Implemented IBM Ignite Quality Platform Plus (IQP+) — a full lifecycle testing platform supporting end-to-end quality assurance workflows", "style": "Bullet Emphasis" },
+    { "text": "Applied AI Engineering and Vibe Coding practices using IBM Consulting Advantage and IBM Bob to accelerate delivery", "style": "Bullet Standard" },
+    { "text": "Collaborated with cross-functional teams to integrate quality platform tooling into client delivery pipelines", "style": "Bullet Standard" },
+    { "text": "Contributed to AI-assisted development workflows, leveraging large language models for code generation and review", "style": "Bullet Standard" },
+    { "text": "Supported IBM's consulting practice in enterprise digital transformation engagements", "style": "Bullet Standard" },
+
+    {
+      "text": "June 2022 – May 2025   XSIS Mitra Utama",
       "style": "Timeline Entry",
       "inline": [{ "text": "XSIS Mitra Utama", "style": "Institution" }]
     },
     {
-      "text": "Bootcamp Participant, Technical Consultant Track (Java Android Developer)",
+      "text": "Bootcamp Instructor & Curriculum Developer",
       "style": "Body Text",
-      "inline": [{ "text": "Bootcamp Participant, Technical Consultant Track (Java Android Developer)", "style": "Job Title" }]
+      "inline": [{ "text": "Bootcamp Instructor & Curriculum Developer", "style": "Job Title" }]
     },
-    { "text": "Completed an intensive Android development bootcamp covering the full mobile engineering stack", "style": "Bullet Standard" },
-    { "text": "Mastered core languages (Kotlin, Java), architecture patterns (MVVM, MVI, MVP, MVC), and reactive programming (Coroutines, RxJava, Flow)", "style": "Bullet Standard" },
-    { "text": "Built foundational skills in UI development (Jetpack Compose, RecyclerView, Navigation Components) and dependency injection (Dagger, Hilt, Koin)", "style": "Bullet Standard" },
-    { "text": "Worked with Firebase suite (Firestore, Auth, Crashlytics, FCM), Retrofit/OkHttp networking, and Room/DataStore persistence", "style": "Bullet Standard" },
-    { "text": "Applied testing and quality tools: Espresso, JUnit, Ktlint, LeakCanary, SonarQube", "style": "Bullet Standard" },
-    { "text": "Distributed apps via Firebase Distribution, Google Play Store (signed APK)", "style": "Bullet Standard" },
+    { "text": "Designed and delivered bootcamp curricula for Spring Boot (backend, Thymeleaf, PostgreSQL, message brokers, containers, microservices), Kotlin Android, and QA Automation tracks", "style": "Bullet Standard" },
+    { "text": "Taught QA Automation covering manual testing, JMeter, Postman, Katalon Studio, SDLC/STLC, and testing methodologies", "style": "Bullet Standard" },
+    { "text": "Authored end-to-end syllabi and course materials for two new tracks: Next.js Fullstack + TypeScript and .NET Core Backend + Vue.js Frontend", "style": "Bullet Standard" },
+    { "text": "Mentored cohorts of engineers from fundamentals to production-ready mobile and backend development", "style": "Bullet Standard" },
+    { "text": "Bridged theoretical concepts with hands-on project delivery, achieving high graduate employment rates", "style": "Bullet Standard" },
+    { "text": "Maintained and updated curriculum content to reflect industry trends and tooling evolution", "style": "Bullet Standard" },
+
+    {
+      "text": "June 2020 – June 2022   XSIS Mitra Utama → PT Tri Adi Bersama (AnterAja)",
+      "style": "Timeline Entry",
+      "inline": [
+        { "text": "XSIS Mitra Utama", "style": "Institution" },
+        { "text": "PT Tri Adi Bersama (AnterAja)", "style": "Institution" }
+      ]
+    },
+    {
+      "text": "Technical Consultant – Kotlin Android Developer",
+      "style": "Body Text",
+      "inline": [{ "text": "Technical Consultant – Kotlin Android Developer", "style": "Job Title" }]
+    },
+    { "text": "Maintained AnterAja B2B internal logistics app and AnterAja B2C consumer app on Google Play Store", "style": "Bullet Standard" },
+    { "text": "Architected and built a cargo monitoring application and a separate COD (Cash on Delivery) application from the ground up", "style": "Bullet Standard" },
+    { "text": "Integrated MoEngage analytics and Firebase Analytics for user behaviour tracking and campaign measurement", "style": "Bullet Standard" },
+    { "text": "Created reusable Android artifact libraries shared across multiple AnterAja internal applications", "style": "Bullet Standard" },
+    { "text": "Implemented package label printing for logistics and Google Maps API integration for real-time shipment tracking", "style": "Bullet Standard" },
+    { "text": "Enforced Clean Code principles and MVVM architecture across the entire codebase, and implemented Unit Tests, Incremental Tests, and SonarQube for code quality analysis", "style": "Bullet Standard" },
 
     {
       "text": "November 2018 – June 2020   XSIS Mitra Utama → PT Sandika Cahaya Mandiri (liteBIG)",
@@ -60,58 +97,21 @@
     { "text": "Applied XMPP protocol extensions (XEP-0065, XEP-0198, XEP-0280, XEP-0313, XEP-0363) to optimise sync, file transfer, and battery performance", "style": "Bullet Gray" },
 
     {
-      "text": "November 2018 – June 2020   XSIS Mitra Utama → PT Tri Adi Bersama (AnterAja)",
-      "style": "Timeline Entry",
-      "inline": [
-        { "text": "XSIS Mitra Utama", "style": "Institution" },
-        { "text": "PT Tri Adi Bersama (AnterAja)", "style": "Institution" }
-      ]
-    },
-    {
-      "text": "Technical Consultant – Kotlin Android Developer",
-      "style": "Body Text",
-      "inline": [{ "text": "Technical Consultant – Kotlin Android Developer", "style": "Job Title" }]
-    },
-    { "text": "Maintained AnterAja B2B internal logistics app and AnterAja B2C consumer app on Google Play Store", "style": "Bullet Standard" },
-    { "text": "Architected and built a cargo monitoring application and a separate COD (Cash on Delivery) application from the ground up", "style": "Bullet Standard" },
-    { "text": "Integrated MoEngage analytics and Firebase Analytics for user behaviour tracking and campaign measurement", "style": "Bullet Standard" },
-    { "text": "Created reusable Android artifact libraries shared across multiple AnterAja internal applications", "style": "Bullet Standard" },
-    { "text": "Implemented package label printing for logistics and Google Maps API integration for real-time shipment tracking", "style": "Bullet Standard" },
-    { "text": "Enforced Clean Code principles and MVVM architecture across the entire codebase, and implemented Unit Tests, Incremental Tests, and SonarQube for code quality analysis", "style": "Bullet Standard" },
-
-    {
-      "text": "June 2022 – May 2025   XSIS Mitra Utama",
+      "text": "September 2018 – November 2018   XSIS Mitra Utama",
       "style": "Timeline Entry",
       "inline": [{ "text": "XSIS Mitra Utama", "style": "Institution" }]
     },
     {
-      "text": "Bootcamp Instructor & Curriculum Developer",
+      "text": "Bootcamp Participant, Technical Consultant Track (Java Android Developer)",
       "style": "Body Text",
-      "inline": [{ "text": "Bootcamp Instructor & Curriculum Developer", "style": "Job Title" }]
+      "inline": [{ "text": "Bootcamp Participant, Technical Consultant Track (Java Android Developer)", "style": "Job Title" }]
     },
-    { "text": "Designed and delivered bootcamp curricula for Spring Boot (backend, Thymeleaf, PostgreSQL, message brokers, containers, microservices), Kotlin Android, and QA Automation tracks", "style": "Bullet Standard" },
-    { "text": "Taught QA Automation covering manual testing, JMeter, Postman, Katalon Studio, SDLC/STLC, and testing methodologies", "style": "Bullet Standard" },
-    { "text": "Authored end-to-end syllabi and course materials for two new tracks: Next.js Fullstack + TypeScript and .NET Core Backend + Vue.js Frontend", "style": "Bullet Standard" },
-    { "text": "Mentored cohorts of engineers from fundamentals to production-ready mobile and backend development", "style": "Bullet Standard" },
-    { "text": "Bridged theoretical concepts with hands-on project delivery, achieving high graduate employment rates", "style": "Bullet Standard" },
-    { "text": "Maintained and updated curriculum content to reflect industry trends and tooling evolution", "style": "Bullet Standard" },
-
-    {
-      "text": "May 2025 – Present   IBM Delivery Indonesia",
-      "style": "Timeline Entry",
-      "inline": [{ "text": "IBM", "style": "Institution" }]
-    },
-    {
-      "text": "Application Developer",
-      "style": "Body Text",
-      "inline": [{ "text": "Application Developer", "style": "Job Title" }]
-    },
-    { "text": "Participated in enterprise training on large-scale business systems including ERP (Oracle) and CRM (Salesforce)", "style": "Bullet Standard" },
-    { "text": "Implemented IBM Ignite Quality Platform Plus (IQP+) — a full lifecycle testing platform supporting end-to-end quality assurance workflows", "style": "Bullet Emphasis" },
-    { "text": "Applied AI Engineering and Vibe Coding practices using IBM Consulting Advantage and IBM Bob to accelerate delivery", "style": "Bullet Standard" },
-    { "text": "Collaborated with cross-functional teams to integrate quality platform tooling into client delivery pipelines", "style": "Bullet Standard" },
-    { "text": "Contributed to AI-assisted development workflows, leveraging large language models for code generation and review", "style": "Bullet Standard" },
-    { "text": "Supported IBM's consulting practice in enterprise digital transformation engagements", "style": "Bullet Standard" },
+    { "text": "Completed an intensive Android development bootcamp covering the full mobile engineering stack", "style": "Bullet Standard" },
+    { "text": "Mastered core languages (Kotlin, Java), architecture patterns (MVVM, MVI, MVP, MVC), and reactive programming (Coroutines, RxJava, Flow)", "style": "Bullet Standard" },
+    { "text": "Built foundational skills in UI development (Jetpack Compose, RecyclerView, Navigation Components) and dependency injection (Dagger, Hilt, Koin)", "style": "Bullet Standard" },
+    { "text": "Worked with Firebase suite (Firestore, Auth, Crashlytics, FCM), Retrofit/OkHttp networking, and Room/DataStore persistence", "style": "Bullet Standard" },
+    { "text": "Applied testing and quality tools: Espresso, JUnit, Ktlint, LeakCanary, SonarQube", "style": "Bullet Standard" },
+    { "text": "Distributed apps via Firebase Distribution, Google Play Store (signed APK)", "style": "Bullet Standard" },
 
     { "text": "EDUCATION", "style": "Section Header" },
 

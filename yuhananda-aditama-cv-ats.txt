@@ -12,46 +12,18 @@ Results-driven Application Developer and Technical Consultant with 7 years of ex
 
 WORK EXPERIENCE
 
-Job Title: Bootcamp Participant, Technical Consultant Track, Java Android Developer
-Company: XSIS Mitra Utama
+Job Title: Application Developer
+Company: IBM Delivery Indonesia
 Location: Indonesia
-Start Date: September 2018
-End Date: November 2018
+Start Date: May 2025
+End Date: Present
 
-- Completed an intensive Android development bootcamp covering the full mobile engineering stack
-- Mastered core languages Kotlin and Java, architecture patterns MVVM, MVI, MVP, and MVC, and reactive programming using Coroutines, RxJava, and Flow
-- Built foundational skills in UI development with Jetpack Compose, RecyclerView, and Navigation Components, and dependency injection using Dagger, Hilt, and Koin
-- Worked with Firebase suite including Firestore, Auth, Crashlytics, and FCM, and Retrofit and OkHttp networking with Room and DataStore persistence
-- Applied testing and quality tools including Espresso, JUnit, Ktlint, and LeakCanary
-- Distributed applications via Firebase Distribution and Google Play Store using signed APK
-
-
-Job Title: Technical Consultant, Java Android Developer
-Company: XSIS Mitra Utama, Client PT Sandika Cahaya Mandiri (liteBIG)
-Location: Indonesia
-Start Date: November 2018
-End Date: June 2020
-
-- Maintained and evolved liteBIG SuperApps, a multi-feature platform combining chat, social media timeline, marketplace, donation, and PPOB features
-- Designed and built the social media and marketplace modules from scratch as new product verticals
-- Led the architectural migration from liteBIG Messenger to the full liteBIG SuperApps platform
-- Developed multiple white-label applications derived from the SuperApps base for external clients with custom requirements
-- Implemented XMPP-based secure messaging with end-to-end encryption using OMEMO, OTR, and OpenPGP, including file sharing and read receipts
-- Applied XMPP protocol extensions to optimise message sync, file transfer, and battery performance on mobile devices
-
-
-Job Title: Technical Consultant, Kotlin Android Developer
-Company: XSIS Mitra Utama, Client PT Tri Adi Bersama (AnterAJA)
-Location: Indonesia
-Start Date: November 2018
-End Date: June 2020
-
-- Maintained AnterAJA B2B internal logistics application and AnterAJA B2C consumer application on Google Play Store
-- Architected and built a cargo monitoring application and a separate COD Cash on Delivery application from the ground up
-- Integrated MoEngage analytics and Firebase Analytics for user behaviour tracking and campaign measurement
-- Created reusable Android artifact libraries shared across multiple AnterAJA internal applications
-- Implemented package label printing for logistics operations and integrated Google Maps API for real-time shipment tracking
-- Enforced Clean Code principles and MVVM Model-View-ViewModel architecture across the entire codebase
+- Participated in enterprise training on large-scale business systems including ERP Enterprise Resource Planning with Oracle and CRM Customer Relationship Management with Salesforce
+- Implemented IBM Ignite Quality Platform Plus IQP+, a full lifecycle testing platform supporting end-to-end quality assurance workflows
+- Applied AI Engineering and Vibe Coding practices using IBM Consulting Advantage and IBM Bob to accelerate software delivery
+- Collaborated with cross-functional teams to integrate quality platform tooling into client delivery pipelines
+- Contributed to AI-assisted development workflows leveraging large language models for code generation and review
+- Supported IBM consulting practice in enterprise digital transformation engagements
 
 
 Job Title: Bootcamp Instructor and Curriculum Developer
@@ -68,18 +40,46 @@ End Date: May 2025
 - Maintained and updated curriculum content to reflect current industry trends and tooling evolution
 
 
-Job Title: Application Developer
-Company: IBM Delivery Indonesia
+Job Title: Technical Consultant, Kotlin Android Developer
+Company: XSIS Mitra Utama, Client PT Tri Adi Bersama (AnterAja)
 Location: Indonesia
-Start Date: May 2025
-End Date: Present
+Start Date: June 2020
+End Date: June 2022
 
-- Delivered enterprise training on large-scale business systems including ERP Enterprise Resource Planning with Oracle and CRM Customer Relationship Management with Salesforce
-- Implemented IBM Ignite Quality Platform Plus IQP+, a full lifecycle testing platform supporting end-to-end quality assurance workflows
-- Applied AI Engineering and Vibe Coding practices using IBM Consulting Advantage and IBM Bob to accelerate software delivery
-- Collaborated with cross-functional teams to integrate quality platform tooling into client delivery pipelines
-- Contributed to AI-assisted development workflows leveraging large language models for code generation and review
-- Supported IBM consulting practice in enterprise digital transformation engagements
+- Maintained AnterAja B2B internal logistics application and AnterAja B2C consumer application on Google Play Store
+- Architected and built a cargo monitoring application and a separate COD Cash on Delivery application from the ground up
+- Integrated MoEngage analytics and Firebase Analytics for user behaviour tracking and campaign measurement
+- Created reusable Android artifact libraries shared across multiple AnterAja internal applications
+- Implemented package label printing for logistics operations and integrated Google Maps API for real-time shipment tracking
+- Enforced Clean Code principles and MVVM Model-View-ViewModel architecture across the entire codebase, and implemented Unit Tests, Incremental Tests, and SonarQube for code quality analysis
+
+
+Job Title: Technical Consultant, Java Android Developer
+Company: XSIS Mitra Utama, Client PT Sandika Cahaya Mandiri (liteBIG)
+Location: Indonesia
+Start Date: November 2018
+End Date: June 2020
+
+- Maintained and evolved liteBIG SuperApps, a multi-feature platform combining chat, social media timeline, marketplace, donation, and PPOB features
+- Designed and built the social media and marketplace modules from scratch as new product verticals
+- Led the architectural migration from liteBIG Messenger to the full liteBIG SuperApps platform
+- Developed multiple white-label applications derived from the SuperApps base for external clients with custom requirements
+- Implemented XMPP-based secure messaging with end-to-end encryption using OMEMO, OTR, and OpenPGP, including file sharing and read receipts
+- Applied XMPP protocol extensions to optimise message sync, file transfer, and battery performance on mobile devices
+
+
+Job Title: Bootcamp Participant, Technical Consultant Track, Java Android Developer
+Company: XSIS Mitra Utama
+Location: Indonesia
+Start Date: September 2018
+End Date: November 2018
+
+- Completed an intensive Android development bootcamp covering the full mobile engineering stack
+- Mastered core languages Kotlin and Java, architecture patterns MVVM, MVI, MVP, and MVC, and reactive programming using Coroutines, RxJava, and Flow
+- Built foundational skills in UI development with Jetpack Compose, RecyclerView, and Navigation Components, and dependency injection using Dagger, Hilt, and Koin
+- Worked with Firebase suite including Firestore, Auth, Crashlytics, and FCM, and Retrofit and OkHttp networking with Room and DataStore persistence
+- Applied testing and quality tools including Espresso, JUnit, Ktlint, LeakCanary, and SonarQube
+- Distributed applications via Firebase Distribution and Google Play Store using signed APK
 
 
 EDUCATION

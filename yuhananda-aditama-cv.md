@@ -16,32 +16,33 @@ Results-driven Application Developer and Technical Consultant with 7+ years of e
 
 ## WORK EXPERIENCE
 
-**September 2018 – November 2018**  
-**XSIS Mitra Utama** — *Bootcamp Participant, Technical Consultant Track (Java Android Developer)*
+**May 2025 – Present**
+**IBM Delivery Indonesia**
+*Application Developer*
 
-- Completed an intensive Android development bootcamp covering the full mobile engineering stack
-- Mastered core languages (Kotlin, Java), architecture patterns (MVVM, MVI, MVP, MVC), and reactive programming (Coroutines, RxJava, Flow)
-- Built foundational skills in UI development (Jetpack Compose, RecyclerView, Navigation Components) and dependency injection (Dagger, Hilt, Koin)
-- Worked with Firebase suite (Firestore, Auth, Crashlytics, FCM), Retrofit/OkHttp networking, and Room/DataStore persistence
-- Applied testing and quality tools: Espresso, JUnit, Ktlint, LeakCanary, SonarQube
-- Distributed apps via Firebase Distribution, Google Play Store (signed APK)
-
----
-
-**November 2018 – June 2020**  
-**XSIS Mitra Utama → Client: PT Sandika Cahaya Mandiri (liteBIG)**  
-*Technical Consultant – Java Android Developer*
-
-- Maintained and evolved **liteBIG SuperApps** — a multi-feature platform combining chat, social media timeline, marketplace, donation, and PPOB
-- Designed and built the social media and marketplace modules from scratch as new product verticals
-- Led the architectural migration from *liteBIG Messenger* to the full **liteBIG SuperApps** platform
-- Developed multiple **white-label applications** derived from the SuperApps base for external clients with custom requirements
-- Implemented XMPP-based secure messaging with end-to-end encryption (OMEMO, OTR, OpenPGP), file sharing, and read receipts
-- Applied XMPP protocol extensions (XEP-0065, XEP-0198, XEP-0280, XEP-0313, XEP-0363) to optimise sync, file transfer, and battery performance
+- Participated in enterprise training on large-scale business systems including **ERP (Oracle)** and **CRM (Salesforce)**
+- Implemented IBM's **Ignite Quality Platform Plus (IQP+)** — a full lifecycle testing platform supporting end-to-end quality assurance workflows
+- Applied **AI Engineering and Vibe Coding** practices using **IBM Consulting Advantage** and **IBM Bob** to accelerate delivery
+- Collaborated with cross-functional teams to integrate quality platform tooling into client delivery pipelines
+- Contributed to AI-assisted development workflows, leveraging large language models for code generation and review
+- Supported IBM's consulting practice in enterprise digital transformation engagements
 
 ---
 
-**November 2018 – June 2020**  
+**June 2022 – May 2025**
+**XSIS Mitra Utama**
+*Bootcamp Instructor & Curriculum Developer*
+
+- Designed and delivered bootcamp curricula for **Spring Boot** (backend, Thymeleaf, PostgreSQL, message brokers, containers, microservices), **Kotlin Android**, and **QA Automation** tracks
+- Taught QA Automation covering manual testing, JMeter, Postman, Katalon Studio, SDLC/STLC, and testing methodologies
+- Authored end-to-end syllabi and course materials for two new tracks: **Next.js Fullstack + TypeScript** and **.NET Core Backend + Vue.js Frontend**
+- Mentored cohorts of engineers from fundamentals to production-ready mobile and backend development
+- Bridged theoretical concepts with hands-on project delivery, achieving high graduate employment rates
+- Maintained and updated curriculum content to reflect industry trends and tooling evolution
+
+---
+
+**June 2020 – June 2022**
 **XSIS Mitra Utama → Client: PT Tri Adi Bersama (AnterAja)**
 *Technical Consultant – Kotlin Android Developer*
 
@@ -54,29 +55,28 @@ Results-driven Application Developer and Technical Consultant with 7+ years of e
 
 ---
 
-**June 2022 – May 2025**  
-**XSIS Mitra Utama**  
-*Bootcamp Instructor & Curriculum Developer*
+**November 2018 – June 2020**
+**XSIS Mitra Utama → Client: PT Sandika Cahaya Mandiri (liteBIG)**
+*Technical Consultant – Java Android Developer*
 
-- Designed and delivered bootcamp curricula for **Spring Boot** (backend, Thymeleaf, PostgreSQL, message brokers, containers, microservices), **Kotlin Android**, and **QA Automation** tracks
-- Taught QA Automation covering manual testing, JMeter, Postman, Katalon Studio, SDLC/STLC, and testing methodologies
-- Authored end-to-end syllabi and course materials for two new tracks: **Next.js Fullstack + TypeScript** and **.NET Core Backend + Vue.js Frontend**
-- Mentored cohorts of engineers from fundamentals to production-ready mobile and backend development
-- Bridged theoretical concepts with hands-on project delivery, achieving high graduate employment rates
-- Maintained and updated curriculum content to reflect industry trends and tooling evolution
+- Maintained and evolved **liteBIG SuperApps** — a multi-feature platform combining chat, social media timeline, marketplace, donation, and PPOB
+- Designed and built the social media and marketplace modules from scratch as new product verticals
+- Led the architectural migration from *liteBIG Messenger* to the full **liteBIG SuperApps** platform
+- Developed multiple **white-label applications** derived from the SuperApps base for external clients with custom requirements
+- Implemented XMPP-based secure messaging with end-to-end encryption (OMEMO, OTR, OpenPGP), file sharing, and read receipts
+- Applied XMPP protocol extensions (XEP-0065, XEP-0198, XEP-0280, XEP-0313, XEP-0363) to optimise sync, file transfer, and battery performance
 
 ---
 
-**May 2025 – Present**  
-**IBM Delivery Indonesia**  
-*Application Developer*
+**September 2018 – November 2018**
+**XSIS Mitra Utama** — *Bootcamp Participant, Technical Consultant Track (Java Android Developer)*
 
-- Participated in enterprise training on large-scale business systems including **ERP (Oracle)** and **CRM (Salesforce)**
-- Implemented IBM's **Ignite Quality Platform Plus (IQP+)** — a full lifecycle testing platform supporting end-to-end quality assurance workflows
-- Applied **AI Engineering and Vibe Coding** practices using **IBM Consulting Advantage** and **IBM Bob** to accelerate delivery
-- Collaborated with cross-functional teams to integrate quality platform tooling into client delivery pipelines
-- Contributed to AI-assisted development workflows, leveraging large language models for code generation and review
-- Supported IBM's consulting practice in enterprise digital transformation engagements
+- Completed an intensive Android development bootcamp covering the full mobile engineering stack
+- Mastered core languages (Kotlin, Java), architecture patterns (MVVM, MVI, MVP, MVC), and reactive programming (Coroutines, RxJava, Flow)
+- Built foundational skills in UI development (Jetpack Compose, RecyclerView, Navigation Components) and dependency injection (Dagger, Hilt, Koin)
+- Worked with Firebase suite (Firestore, Auth, Crashlytics, FCM), Retrofit/OkHttp networking, and Room/DataStore persistence
+- Applied testing and quality tools: Espresso, JUnit, Ktlint, LeakCanary, SonarQube
+- Distributed apps via Firebase Distribution, Google Play Store (signed APK)
 
 ---
 
