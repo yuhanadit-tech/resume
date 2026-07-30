@@ -134,15 +134,11 @@ def build():
 
     pdf.set_font('DejaVu', '', 9)
     pdf.set_text_color(*MUTED)
-    contacts = [
-        'yuhananda.aditama.tech@gmail.com',
-        '+62 857 9926 1521',
-        'Yogyakarta, Indonesia',
-        'linkedin.com/in/yuhanadit',
-        'github.com/yuhanadit-tech',
-    ]
-    pdf.cell(0, 4.5, '   |   '.join(contacts),
-             new_x=XPos.LMARGIN, new_y=YPos.NEXT)
+    # Split into two rows so the line never overflows the page width
+    row1 = 'yuhananda.aditama.tech@gmail.com   |   +62 857 9926 1521   |   Yogyakarta, Indonesia'
+    row2 = 'linkedin.com/in/yuhanadit   |   github.com/yuhanadit-tech'
+    pdf.cell(0, 4.5, row1, new_x=XPos.LMARGIN, new_y=YPos.NEXT)
+    pdf.cell(0, 4.5, row2, new_x=XPos.LMARGIN, new_y=YPos.NEXT)
     pdf.ln(2)
     pdf.set_draw_color(229, 231, 235)
     pdf.set_line_width(0.4)
